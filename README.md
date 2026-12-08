@@ -1,35 +1,29 @@
-# Hey, I'm Ismael 👋
+# Hey, I'm Ismael! 👋
 
-CS + Math @ Rutgers University
+🎓 CS + Math student at Rutgers University  
+📍 New Jersey | 💻 Always curious, always learning
 
-I'm interested in building software that solves interesting problems, from full-stack applications and backend infrastructure to AI-powered systems.
+I'm someone who enjoys exploring different fields, connecting ideas, and figuring out how things work. Outside of coursework, I'm usually building something, learning a new technology, or diving down a technical rabbit hole.
 
-I enjoy working across different layers of the stack: designing databases, building APIs, experimenting with LLMs, and understanding the systems that make software work.
-
-### 🔨 What I'm interested in
-
-- **Software Engineering:** Full-stack development, backend systems, API design, and database architecture.
-- **AI & Machine Learning:** LLM applications, AI agents, retrieval systems, and trustworthy AI.
-- **Systems Programming:** C/C++, compilers, performance, and understanding software at a lower level.
+### 💡 Interests
+- 💻 **Software Engineering** — Full-stack development, backend systems, APIs, and database design.
+- 🤖 **AI & Machine Learning** — LLM applications, AI agents, retrieval systems, and trustworthy AI.
+- ⚙️ **Systems** — C/C++, compilers, and understanding software under the hood.
 
 ### 🚀 Things I've built
-
 - 🧠 [**Transformer Inference Engine**](https://github.com/Ishy546/Transformer-Inference-Engine) — Exploring transformer internals and implementing inference components in C++ and CUDA.
 - 🔬 [**Bedside**](https://github.com/ks007x/QuestionNHANES) — An AI research copilot connecting natural-language research questions to reproducible statistical analysis.
 - 📄 [**Digital Document Portal**](https://github.com/sanikadeshmukh3/Digital-Document-Signing-Portal) — A document management and e-signature platform with relational database design and configurable approval workflows.
 
-### 🔬 Beyond the projects
+### 🔬 Research
+Previously, I participated in an **NSF REU at Rochester Institute of Technology**, researching trustworthy AI and evaluating coding agents on real-world software maintenance tasks.
 
-Previously, I worked on trustworthy AI research through an NSF REU at Rochester Institute of Technology, studying how coding agents handle real-world software maintenance tasks.
+### 🛠️ Tech Stack
+**Languages:** Python · Java · C · C++ · JavaScript · TypeScript · SQL · OCaml · R
 
-### 🛠️ Tools I work with
+**Frameworks & Tools:** React · FastAPI · Node.js · Express · PyTorch · MySQL · PostgreSQL · Docker · AWS · Git
 
-`Python` `Java` `C` `C++` `JavaScript` `TypeScript` `SQL` `OCaml` `R`
-
-`React` `FastAPI` `Node.js` `Express` `PyTorch` `MySQL` `PostgreSQL` `Docker` `AWS` `Git`
-
-### 📫 Let's connect
-
+### 🤝 Connect
 [LinkedIn](https://linkedin.com/in/ismaelanwar) · [Email](mailto:ismaelanwar65@gmail.com)
 
 <!--
