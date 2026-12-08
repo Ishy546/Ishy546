@@ -11,9 +11,10 @@ I'm someone who enjoys exploring different fields, connecting ideas, and figurin
 - ⚙️ **Systems** — C/C++, compilers, and understanding software under the hood.
 
 ### 🚀 Things I've built
-- 🧠 [**Transformer Inference Engine**](https://github.com/Ishy546/Transformer-Inference-Engine) — Exploring transformer internals and implementing inference components in C++ and CUDA.
-- 🔬 [**Bedside**](https://github.com/ks007x/QuestionNHANES) — An AI research copilot connecting natural-language research questions to reproducible statistical analysis.
 - 📄 [**Digital Document Portal**](https://github.com/sanikadeshmukh3/Digital-Document-Signing-Portal) — A document management and e-signature platform with relational database design and configurable approval workflows.
+- 🔬 [**Bedside**](https://github.com/ks007x/QuestionNHANES) — An AI research copilot connecting natural-language research questions to reproducible statistical analysis.
+- 🧠 [**Transformer Inference Engine**](https://github.com/Ishy546/Transformer-Inference-Engine) — Exploring transformer internals and implementing inference components in C++ and CUDA.
+
 
 ### 🔬 Research
 Previously, I participated in an **NSF REU at Rochester Institute of Technology**, researching trustworthy AI and evaluating coding agents on real-world software maintenance tasks.
